@@ -7,6 +7,7 @@
   "family": null,
   "detail": "SURICATA HTTP Response excessive header repetition",
   "dest": "172.16.8.49",
+  "host": "www.devinnovationhab.team",
   "flows": null
  },
  {
@@ -17,6 +18,7 @@
   "family": null,
   "detail": "73 new flows",
   "dest": null,
+  "host": null,
   "flows": 73
  },
  {
@@ -27,6 +29,7 @@
   "family": null,
   "detail": "ET INFO Microsoft Connection Test",
   "dest": "23.33.85.235",
+  "host": "www.msftconnecttest.com",
   "flows": null
  },
  {
@@ -37,6 +40,7 @@
   "family": null,
   "detail": "29 new flows",
   "dest": null,
+  "host": null,
   "flows": 29
  },
  {
@@ -47,6 +51,7 @@
   "family": null,
   "detail": "15 new flows",
   "dest": null,
+  "host": null,
   "flows": 15
  },
  {
@@ -57,6 +62,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -67,6 +73,7 @@
   "family": null,
   "detail": "58 new flows",
   "dest": null,
+  "host": null,
   "flows": 58
  },
  {
@@ -77,6 +84,7 @@
   "family": null,
   "detail": "ET INFO Microsoft Connection Test",
   "dest": "23.220.206.14",
+  "host": "www.msftconnecttest.com",
   "flows": null
  },
  {
@@ -87,6 +95,7 @@
   "family": null,
   "detail": "30 new flows",
   "dest": null,
+  "host": null,
   "flows": 30
  },
  {
@@ -97,6 +106,7 @@
   "family": null,
   "detail": "27 new flows",
   "dest": null,
+  "host": null,
   "flows": 27
  },
  {
@@ -107,6 +117,7 @@
   "family": null,
   "detail": "9 new flows",
   "dest": null,
+  "host": null,
   "flows": 9
  },
  {
@@ -117,6 +128,7 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
  },
  {
@@ -127,6 +139,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -137,6 +150,7 @@
   "family": null,
   "detail": "9 new flows",
   "dest": null,
+  "host": null,
   "flows": 9
  },
  {
@@ -147,6 +161,7 @@
   "family": null,
   "detail": "6 new flows",
   "dest": null,
+  "host": null,
   "flows": 6
  },
  {
@@ -157,6 +172,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -167,6 +183,7 @@
   "family": null,
   "detail": "27 new flows",
   "dest": null,
+  "host": null,
   "flows": 27
  },
  {
@@ -177,6 +194,7 @@
   "family": null,
   "detail": "22 new flows",
   "dest": null,
+  "host": null,
   "flows": 22
  },
  {
@@ -187,6 +205,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -197,6 +216,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -207,6 +227,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -217,6 +238,7 @@
   "family": null,
   "detail": "31 new flows",
   "dest": null,
+  "host": null,
   "flows": 31
  },
  {
@@ -227,6 +249,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -237,6 +260,7 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
  },
  {
@@ -247,6 +271,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -257,6 +282,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -267,6 +293,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -277,6 +304,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -287,6 +315,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -297,6 +326,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -307,6 +337,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -317,6 +348,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -327,6 +359,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -337,6 +370,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -347,6 +381,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -357,6 +392,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -367,6 +403,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -377,6 +414,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -387,6 +425,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -397,6 +436,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "172.64.155.76",
+  "host": "www.independent.ie",
   "flows": null
  },
  {
@@ -407,6 +447,7 @@
   "family": null,
   "detail": "8 new flows",
   "dest": null,
+  "host": null,
   "flows": 8
  },
  {
@@ -417,6 +458,7 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
  },
  {
@@ -427,6 +469,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -437,6 +480,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -447,6 +491,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -457,6 +502,7 @@
   "family": null,
   "detail": "8 new flows",
   "dest": null,
+  "host": null,
   "flows": 8
  },
  {
@@ -467,6 +513,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "146.59.71.167",
+  "host": "www.grinswakebthu.info",
   "flows": null
  },
  {
@@ -477,6 +524,7 @@
   "family": null,
   "detail": "ET DNS Query for .cc TLD",
   "dest": "172.16.8.8",
+  "host": null,
   "flows": null
  },
  {
@@ -487,6 +535,7 @@
   "family": null,
   "detail": "7 new flows",
   "dest": null,
+  "host": null,
   "flows": 7
  },
  {
@@ -497,6 +546,7 @@
   "family": null,
   "detail": "10 new flows",
   "dest": null,
+  "host": null,
   "flows": 10
  },
  {
@@ -507,6 +557,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "38.182.168.246",
+  "host": "www.taibeinan.cc",
   "flows": null
  },
  {
@@ -517,6 +568,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -527,6 +579,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -537,6 +590,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -547,6 +601,7 @@
   "family": null,
   "detail": "SURICATA HTTP Unexpected Request body",
   "dest": "45.130.41.161",
+  "host": "www.legenda-sochi.com",
   "flows": null
  },
  {
@@ -557,6 +612,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -567,6 +623,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "45.130.41.161",
+  "host": "www.legenda-sochi.com",
   "flows": null
  },
  {
@@ -577,6 +634,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -587,6 +645,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -597,6 +656,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "172.67.162.153",
+  "host": "www.titanium303.com",
   "flows": null
  },
  {
@@ -607,6 +667,7 @@
   "family": null,
   "detail": "SURICATA HTTP Response excessive header repetition",
   "dest": "172.16.8.49",
+  "host": "www.titanium303.com",
   "flows": null
  },
  {
@@ -617,6 +678,7 @@
   "family": null,
   "detail": "13 new flows",
   "dest": null,
+  "host": null,
   "flows": 13
  },
  {
@@ -627,6 +689,7 @@
   "family": null,
   "detail": "6 new flows",
   "dest": null,
+  "host": null,
   "flows": 6
  },
  {
@@ -637,6 +700,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "121.54.163.148",
+  "host": "www.21207628.shop",
   "flows": null
  },
  {
@@ -647,6 +711,7 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
  },
  {
@@ -657,6 +722,7 @@
   "family": null,
   "detail": "8 new flows",
   "dest": null,
+  "host": null,
   "flows": 8
  },
  {
@@ -667,6 +733,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -677,6 +744,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -687,6 +755,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "199.192.27.50",
+  "host": "www.kentmediallc.com",
   "flows": null
  },
  {
@@ -697,6 +766,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -707,6 +777,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -717,6 +788,7 @@
   "family": null,
   "detail": "SURICATA HTTP Unexpected Request body",
   "dest": "66.29.149.91",
+  "host": "www.earthframe.site",
   "flows": null
  },
  {
@@ -727,6 +799,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -737,6 +810,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "66.29.149.91",
+  "host": "www.earthframe.site",
   "flows": null
  },
  {
@@ -747,6 +821,7 @@
   "family": null,
   "detail": "12 new flows",
   "dest": null,
+  "host": null,
   "flows": 12
  },
  {
@@ -757,6 +832,7 @@
   "family": null,
   "detail": "12 new flows",
   "dest": null,
+  "host": null,
   "flows": 12
  },
  {
@@ -767,6 +843,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "183.90.186.205",
+  "host": "www.p3x63q.garden",
   "flows": null
  },
  {
@@ -777,6 +854,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -787,6 +865,7 @@
   "family": null,
   "detail": "14 new flows",
   "dest": null,
+  "host": null,
   "flows": 14
  },
  {
@@ -797,6 +876,7 @@
   "family": null,
   "detail": "9 new flows",
   "dest": null,
+  "host": null,
   "flows": 9
  },
  {
@@ -807,6 +887,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "156.247.51.39",
+  "host": "www.z61gqw.beer",
   "flows": null
  },
  {
@@ -817,6 +898,7 @@
   "family": null,
   "detail": "6 new flows",
   "dest": null,
+  "host": null,
   "flows": 6
  },
  {
@@ -827,6 +909,7 @@
   "family": null,
   "detail": "19 new flows",
   "dest": null,
+  "host": null,
   "flows": 19
  },
  {
@@ -837,6 +920,7 @@
   "family": null,
   "detail": "SURICATA HTTP Response excessive header repetition",
   "dest": "172.16.8.49",
+  "host": "www.www-bet456.co",
   "flows": null
  },
  {
@@ -847,6 +931,7 @@
   "family": null,
   "detail": "SURICATA HTTP Response excessive header repetition",
   "dest": "172.16.8.49",
+  "host": "www.www-bet456.co",
   "flows": null
  },
  {
@@ -857,6 +942,7 @@
   "family": null,
   "detail": "ET HUNTING SUSPICIOUS Dotted Quad Host MZ Response",
   "dest": "172.16.8.49",
+  "host": "173.46.81.201",
   "flows": null
  },
  {
@@ -867,6 +953,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "172.67.219.130",
+  "host": "www.www-bet456.co",
   "flows": null
  },
  {
@@ -877,6 +964,7 @@
   "family": null,
   "detail": "SURICATA HTTP Response excessive header repetition",
   "dest": "172.16.8.49",
+  "host": "www.www-bet456.co",
   "flows": null
  },
  {
@@ -887,6 +975,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -897,6 +986,7 @@
   "family": null,
   "detail": "10 new flows",
   "dest": null,
+  "host": null,
   "flows": 10
  },
  {
@@ -907,6 +997,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -917,6 +1008,7 @@
   "family": null,
   "detail": "SURICATA HTTP Unexpected Request body",
   "dest": "81.2.196.19",
+  "host": "www.moxom.online",
   "flows": null
  },
  {
@@ -927,6 +1019,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "81.2.196.19",
+  "host": "www.moxom.online",
   "flows": null
  },
  {
@@ -937,6 +1030,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -947,6 +1041,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -957,6 +1052,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "104.21.76.210",
+  "host": "www.thvwzs.com",
   "flows": null
  },
  {
@@ -967,6 +1063,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -977,6 +1074,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -987,6 +1085,7 @@
   "family": null,
   "detail": "SURICATA HTTP Response excessive header repetition",
   "dest": "172.16.8.49",
+  "host": "www.devinnovationhab.team",
   "flows": null
  },
  {
@@ -997,6 +1096,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -1007,6 +1107,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "104.21.42.23",
+  "host": "www.devinnovationhab.team",
   "flows": null
  },
  {
@@ -1017,6 +1118,7 @@
   "family": null,
   "detail": "SURICATA HTTP Response excessive header repetition",
   "dest": "172.16.8.49",
+  "host": "www.devinnovationhab.team",
   "flows": null
  },
  {
@@ -1027,6 +1129,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -1037,6 +1140,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -1047,6 +1151,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "89.110.89.25",
+  "host": "www.amlgames.site",
   "flows": null
  },
  {
@@ -1057,6 +1162,7 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
  },
  {
@@ -1067,6 +1173,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "172.64.155.76",
+  "host": "www.independent.ie",
   "flows": null
  },
  {
@@ -1077,6 +1184,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -1087,6 +1195,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -1097,6 +1206,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -1107,6 +1217,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "146.59.71.167",
+  "host": "www.grinswakebthu.info",
   "flows": null
  },
  {
@@ -1117,6 +1228,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  },
  {
@@ -1127,6 +1239,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -1137,6 +1250,7 @@
   "family": "FormBook",
   "detail": "ET MALWARE FormBook CnC Checkin (GET) M5",
   "dest": "38.182.168.246",
+  "host": "www.taibeinan.cc",
   "flows": null
  },
  {
@@ -1147,6 +1261,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -1157,6 +1272,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -1167,6 +1283,7 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
  }
 ]

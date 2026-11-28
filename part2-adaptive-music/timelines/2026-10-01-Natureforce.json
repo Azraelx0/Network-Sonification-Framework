@@ -7,6 +7,7 @@
   "family": null,
   "detail": "62 new flows",
   "dest": null,
+  "host": null,
   "flows": 62
  },
  {
@@ -17,6 +18,7 @@
   "family": null,
   "detail": "ET INFO Microsoft Connection Test",
   "dest": "23.219.87.72",
+  "host": "www.msftconnecttest.com",
   "flows": null
  },
  {
@@ -27,6 +29,7 @@
   "family": null,
   "detail": "20 new flows",
   "dest": null,
+  "host": null,
   "flows": 20
  },
  {
@@ -37,6 +40,7 @@
   "family": null,
   "detail": "13 new flows",
   "dest": null,
+  "host": null,
   "flows": 13
  },
  {
@@ -47,6 +51,7 @@
   "family": null,
   "detail": "8 new flows",
   "dest": null,
+  "host": null,
   "flows": 8
  },
  {
@@ -57,6 +62,7 @@
   "family": null,
   "detail": "74 new flows",
   "dest": null,
+  "host": null,
   "flows": 74
  },
  {
@@ -67,6 +73,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -77,6 +84,7 @@
   "family": null,
   "detail": "24 new flows",
   "dest": null,
+  "host": null,
   "flows": 24
  },
  {
@@ -87,6 +95,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -97,6 +106,7 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
  },
  {
@@ -107,6 +117,7 @@
   "family": null,
   "detail": "8 new flows",
   "dest": null,
+  "host": null,
   "flows": 8
  },
  {
@@ -117,6 +128,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -127,6 +139,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -137,6 +150,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -147,6 +161,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -157,6 +172,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -167,6 +183,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -177,6 +194,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -187,6 +205,7 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
  },
  {
@@ -197,6 +216,7 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
  },
  {
@@ -207,6 +227,7 @@
   "family": null,
   "detail": "ET INFO Executable Download from dotted-quad Host",
   "dest": "107.175.82.242",
+  "host": "107.175.82.242",
   "flows": null
  },
  {
@@ -217,6 +238,7 @@
   "family": null,
   "detail": "ET HUNTING curl User-Agent to Dotted Quad",
   "dest": "107.175.82.242",
+  "host": "107.175.82.242",
   "flows": null
  },
  {
@@ -227,6 +249,7 @@
   "family": null,
   "detail": "ET INFO PE EXE or DLL Windows file download HTTP",
   "dest": "10.10.1.128",
+  "host": "107.175.82.242",
   "flows": null
  },
  {
@@ -237,6 +260,7 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
  },
  {
@@ -247,6 +271,7 @@
   "family": null,
   "detail": "ET INFO Observed Google DNS over HTTPS Domain (dns .google in TLS SNI)",
   "dest": "8.8.4.4",
+  "host": "dns.google",
   "flows": null
  },
  {
@@ -257,7 +282,23 @@
   "family": "RMS",
   "detail": "C2 session (flow)",
   "dest": "195.63.128.106",
+  "host": null,
   "flows": null
+ },
+ {
+  "t": 196.974,
+  "time": "19:30:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session to 195.63.128.106 (0.2 KB/s up, 6.3 KB/s down)",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "start",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 200.0,
@@ -267,7 +308,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 206.974,
+  "time": "19:30:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 207.898,
@@ -277,6 +334,7 @@
   "family": null,
   "detail": "SURICATA STREAM excessive retransmissions",
   "dest": "10.10.1.128",
+  "host": null,
   "flows": null
  },
  {
@@ -287,7 +345,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 216.974,
+  "time": "19:31:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 220.0,
@@ -297,7 +371,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 226.974,
+  "time": "19:31:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 230.0,
@@ -307,7 +397,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 236.974,
+  "time": "19:31:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 240.0,
@@ -317,7 +423,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 246.974,
+  "time": "19:31:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 250.0,
@@ -327,7 +449,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 256.974,
+  "time": "19:31:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 260.0,
@@ -337,7 +475,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 266.974,
+  "time": "19:31:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 270.0,
@@ -347,7 +501,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 276.974,
+  "time": "19:32:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 280.0,
@@ -357,7 +527,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 286.974,
+  "time": "19:32:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 290.0,
@@ -367,7 +553,23 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
+ },
+ {
+  "t": 296.974,
+  "time": "19:32:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 300.0,
@@ -377,7 +579,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 306.974,
+  "time": "19:32:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 310.0,
@@ -387,7 +605,23 @@
   "family": null,
   "detail": "8 new flows",
   "dest": null,
+  "host": null,
   "flows": 8
+ },
+ {
+  "t": 316.974,
+  "time": "19:32:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 320.0,
@@ -397,7 +631,23 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
+ },
+ {
+  "t": 326.974,
+  "time": "19:32:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 330.0,
@@ -407,7 +657,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 336.974,
+  "time": "19:33:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 340.0,
@@ -417,7 +683,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 346.974,
+  "time": "19:33:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 350.0,
@@ -427,7 +709,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 356.974,
+  "time": "19:33:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 360.0,
@@ -437,7 +735,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 366.974,
+  "time": "19:33:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 370.0,
@@ -447,7 +761,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 376.974,
+  "time": "19:33:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 380.0,
@@ -457,7 +787,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 386.974,
+  "time": "19:33:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 390.0,
@@ -467,7 +813,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 396.974,
+  "time": "19:34:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 400.0,
@@ -477,7 +839,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 406.974,
+  "time": "19:34:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 410.0,
@@ -487,7 +865,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 416.974,
+  "time": "19:34:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 420.0,
@@ -497,7 +891,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 426.974,
+  "time": "19:34:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 430.0,
@@ -507,7 +917,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 436.974,
+  "time": "19:34:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 440.0,
@@ -517,7 +943,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 446.974,
+  "time": "19:34:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 450.0,
@@ -527,7 +969,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 456.974,
+  "time": "19:35:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 460.0,
@@ -537,7 +995,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 466.974,
+  "time": "19:35:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 470.0,
@@ -547,7 +1021,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 476.974,
+  "time": "19:35:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 480.0,
@@ -557,7 +1047,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 486.974,
+  "time": "19:35:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 490.0,
@@ -567,7 +1073,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 496.974,
+  "time": "19:35:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 500.0,
@@ -577,7 +1099,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 506.974,
+  "time": "19:35:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 510.0,
@@ -587,7 +1125,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 516.974,
+  "time": "19:36:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 520.0,
@@ -597,7 +1151,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 526.974,
+  "time": "19:36:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 530.0,
@@ -607,7 +1177,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 536.974,
+  "time": "19:36:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 540.0,
@@ -617,7 +1203,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 546.974,
+  "time": "19:36:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 550.0,
@@ -627,7 +1229,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 556.974,
+  "time": "19:36:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 560.0,
@@ -637,7 +1255,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 566.974,
+  "time": "19:36:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 570.0,
@@ -647,7 +1281,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 576.974,
+  "time": "19:37:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 580.0,
@@ -657,7 +1307,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 586.974,
+  "time": "19:37:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 590.0,
@@ -667,7 +1333,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 596.974,
+  "time": "19:37:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 600.0,
@@ -677,7 +1359,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 606.974,
+  "time": "19:37:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 610.0,
@@ -687,7 +1385,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 616.974,
+  "time": "19:37:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 620.0,
@@ -697,7 +1411,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 626.974,
+  "time": "19:37:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 630.0,
@@ -707,7 +1437,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 636.974,
+  "time": "19:38:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 640.0,
@@ -717,7 +1463,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 646.974,
+  "time": "19:38:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 650.0,
@@ -727,7 +1489,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 656.974,
+  "time": "19:38:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 660.0,
@@ -737,7 +1515,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 666.974,
+  "time": "19:38:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 670.0,
@@ -747,7 +1541,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 676.974,
+  "time": "19:38:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 680.0,
@@ -757,7 +1567,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 686.974,
+  "time": "19:38:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 690.0,
@@ -767,7 +1593,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 696.974,
+  "time": "19:39:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 700.0,
@@ -777,7 +1619,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 706.974,
+  "time": "19:39:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 710.0,
@@ -787,7 +1645,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 716.974,
+  "time": "19:39:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 720.0,
@@ -797,7 +1671,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 726.974,
+  "time": "19:39:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 730.0,
@@ -807,7 +1697,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 736.974,
+  "time": "19:39:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 740.0,
@@ -817,7 +1723,23 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
+ },
+ {
+  "t": 746.974,
+  "time": "19:39:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 750.0,
@@ -827,7 +1749,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 756.974,
+  "time": "19:40:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 760.0,
@@ -837,7 +1775,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 766.974,
+  "time": "19:40:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 770.0,
@@ -847,7 +1801,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 776.974,
+  "time": "19:40:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 780.0,
@@ -857,7 +1827,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 786.974,
+  "time": "19:40:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 790.0,
@@ -867,7 +1853,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 796.974,
+  "time": "19:40:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 800.0,
@@ -877,7 +1879,23 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
+ },
+ {
+  "t": 806.974,
+  "time": "19:40:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 810.0,
@@ -887,7 +1905,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 816.974,
+  "time": "19:41:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 820.0,
@@ -897,7 +1931,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 826.974,
+  "time": "19:41:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 830.0,
@@ -907,7 +1957,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 836.974,
+  "time": "19:41:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 840.0,
@@ -917,7 +1983,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 846.974,
+  "time": "19:41:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 850.0,
@@ -927,7 +2009,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 856.974,
+  "time": "19:41:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 860.0,
@@ -937,7 +2035,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 866.974,
+  "time": "19:41:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 870.0,
@@ -947,7 +2061,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 876.974,
+  "time": "19:42:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 880.0,
@@ -957,7 +2087,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 886.974,
+  "time": "19:42:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 890.0,
@@ -967,7 +2113,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 896.974,
+  "time": "19:42:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 900.0,
@@ -977,7 +2139,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 906.974,
+  "time": "19:42:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 910.0,
@@ -987,7 +2165,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 916.974,
+  "time": "19:42:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 920.0,
@@ -997,7 +2191,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 926.974,
+  "time": "19:42:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 930.0,
@@ -1007,7 +2217,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 936.974,
+  "time": "19:43:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 940.0,
@@ -1017,7 +2243,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 946.974,
+  "time": "19:43:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 950.0,
@@ -1027,7 +2269,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 956.974,
+  "time": "19:43:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 960.0,
@@ -1037,7 +2295,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 966.974,
+  "time": "19:43:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 970.0,
@@ -1047,7 +2321,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 976.974,
+  "time": "19:43:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 980.0,
@@ -1057,7 +2347,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 986.974,
+  "time": "19:43:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 990.0,
@@ -1067,7 +2373,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 996.974,
+  "time": "19:44:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1000.0,
@@ -1077,7 +2399,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1006.974,
+  "time": "19:44:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1010.0,
@@ -1087,7 +2425,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1016.974,
+  "time": "19:44:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1020.0,
@@ -1097,7 +2451,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1026.974,
+  "time": "19:44:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1030.0,
@@ -1107,7 +2477,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1036.974,
+  "time": "19:44:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1040.0,
@@ -1117,7 +2503,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1046.974,
+  "time": "19:44:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1050.0,
@@ -1127,7 +2529,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1056.974,
+  "time": "19:45:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1060.0,
@@ -1137,7 +2555,23 @@
   "family": null,
   "detail": "4 new flows",
   "dest": null,
+  "host": null,
   "flows": 4
+ },
+ {
+  "t": 1066.974,
+  "time": "19:45:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1070.0,
@@ -1147,7 +2581,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1076.974,
+  "time": "19:45:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1080.0,
@@ -1157,7 +2607,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1086.974,
+  "time": "19:45:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1090.0,
@@ -1167,7 +2633,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1096.974,
+  "time": "19:45:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1100.0,
@@ -1177,7 +2659,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1106.974,
+  "time": "19:45:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1110.0,
@@ -1187,7 +2685,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1116.974,
+  "time": "19:46:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1120.0,
@@ -1197,7 +2711,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1126.974,
+  "time": "19:46:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1130.0,
@@ -1207,7 +2737,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1136.974,
+  "time": "19:46:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1140.0,
@@ -1217,7 +2763,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1146.974,
+  "time": "19:46:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1150.0,
@@ -1227,7 +2789,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1156.974,
+  "time": "19:46:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1160.0,
@@ -1237,7 +2815,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1166.974,
+  "time": "19:46:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1170.0,
@@ -1247,7 +2841,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1176.974,
+  "time": "19:47:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1180.0,
@@ -1257,7 +2867,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1186.974,
+  "time": "19:47:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1190.0,
@@ -1267,7 +2893,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1196.974,
+  "time": "19:47:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1200.0,
@@ -1277,7 +2919,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1206.974,
+  "time": "19:47:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1210.0,
@@ -1287,7 +2945,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1216.974,
+  "time": "19:47:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1220.0,
@@ -1297,7 +2971,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1226.974,
+  "time": "19:47:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1230.0,
@@ -1307,7 +2997,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1236.974,
+  "time": "19:48:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1240.0,
@@ -1317,7 +3023,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1246.974,
+  "time": "19:48:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1250.0,
@@ -1327,7 +3049,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 1256.974,
+  "time": "19:48:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1260.0,
@@ -1337,7 +3075,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1266.974,
+  "time": "19:48:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1270.0,
@@ -1347,7 +3101,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1276.974,
+  "time": "19:48:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1280.0,
@@ -1357,7 +3127,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1286.974,
+  "time": "19:48:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1290.0,
@@ -1367,7 +3153,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1296.974,
+  "time": "19:49:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1300.0,
@@ -1377,7 +3179,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1306.974,
+  "time": "19:49:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1310.0,
@@ -1387,7 +3205,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1316.974,
+  "time": "19:49:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1320.0,
@@ -1397,7 +3231,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1326.974,
+  "time": "19:49:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1330.0,
@@ -1407,7 +3257,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1336.974,
+  "time": "19:49:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1340.0,
@@ -1417,7 +3283,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1346.974,
+  "time": "19:49:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1350.0,
@@ -1427,7 +3309,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1356.974,
+  "time": "19:50:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1360.0,
@@ -1437,7 +3335,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1366.974,
+  "time": "19:50:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1370.0,
@@ -1447,7 +3361,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1376.974,
+  "time": "19:50:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1380.0,
@@ -1457,7 +3387,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1386.974,
+  "time": "19:50:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1390.0,
@@ -1467,7 +3413,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1396.974,
+  "time": "19:50:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1400.0,
@@ -1477,7 +3439,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1406.974,
+  "time": "19:50:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1410.0,
@@ -1487,7 +3465,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1416.974,
+  "time": "19:51:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1420.0,
@@ -1497,7 +3491,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1426.974,
+  "time": "19:51:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1430.0,
@@ -1507,7 +3517,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1436.974,
+  "time": "19:51:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1440.0,
@@ -1517,7 +3543,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1446.974,
+  "time": "19:51:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1450.0,
@@ -1527,7 +3569,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1456.974,
+  "time": "19:51:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1460.0,
@@ -1537,7 +3595,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1466.974,
+  "time": "19:51:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1470.0,
@@ -1547,7 +3621,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1476.974,
+  "time": "19:52:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1480.0,
@@ -1557,7 +3647,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1486.974,
+  "time": "19:52:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1490.0,
@@ -1567,7 +3673,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1496.974,
+  "time": "19:52:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1500.0,
@@ -1577,7 +3699,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1506.974,
+  "time": "19:52:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1510.0,
@@ -1587,7 +3725,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1516.974,
+  "time": "19:52:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1520.0,
@@ -1597,7 +3751,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1526.974,
+  "time": "19:52:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1530.0,
@@ -1607,7 +3777,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1536.974,
+  "time": "19:53:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1540.0,
@@ -1617,7 +3803,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1546.974,
+  "time": "19:53:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1550.0,
@@ -1627,7 +3829,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1556.974,
+  "time": "19:53:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1560.0,
@@ -1637,7 +3855,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 1566.974,
+  "time": "19:53:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1570.0,
@@ -1647,7 +3881,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1576.974,
+  "time": "19:53:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1580.0,
@@ -1657,7 +3907,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1586.974,
+  "time": "19:53:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1590.0,
@@ -1667,7 +3933,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1596.974,
+  "time": "19:54:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1600.0,
@@ -1677,7 +3959,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1606.974,
+  "time": "19:54:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1610.0,
@@ -1687,7 +3985,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1616.974,
+  "time": "19:54:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1620.0,
@@ -1697,7 +4011,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1626.974,
+  "time": "19:54:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1630.0,
@@ -1707,7 +4037,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1636.974,
+  "time": "19:54:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1640.0,
@@ -1717,7 +4063,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1646.974,
+  "time": "19:54:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1650.0,
@@ -1727,7 +4089,23 @@
   "family": null,
   "detail": "6 new flows",
   "dest": null,
+  "host": null,
   "flows": 6
+ },
+ {
+  "t": 1656.974,
+  "time": "19:55:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1660.0,
@@ -1737,7 +4115,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1666.974,
+  "time": "19:55:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1670.0,
@@ -1747,7 +4141,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1676.974,
+  "time": "19:55:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1680.0,
@@ -1757,7 +4167,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1686.974,
+  "time": "19:55:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1690.0,
@@ -1767,7 +4193,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1696.974,
+  "time": "19:55:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1700.0,
@@ -1777,7 +4219,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1706.974,
+  "time": "19:55:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1710.0,
@@ -1787,7 +4245,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1716.974,
+  "time": "19:56:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1720.0,
@@ -1797,7 +4271,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 1726.974,
+  "time": "19:56:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1730.0,
@@ -1807,7 +4297,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1736.974,
+  "time": "19:56:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1740.0,
@@ -1817,7 +4323,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1746.974,
+  "time": "19:56:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1750.0,
@@ -1827,7 +4349,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1756.974,
+  "time": "19:56:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1760.0,
@@ -1837,7 +4375,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1766.974,
+  "time": "19:56:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1770.0,
@@ -1847,7 +4401,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1776.974,
+  "time": "19:57:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1780.0,
@@ -1857,7 +4427,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1786.974,
+  "time": "19:57:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1790.0,
@@ -1867,7 +4453,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1796.974,
+  "time": "19:57:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1800.0,
@@ -1877,7 +4479,23 @@
   "family": null,
   "detail": "5 new flows",
   "dest": null,
+  "host": null,
   "flows": 5
+ },
+ {
+  "t": 1806.974,
+  "time": "19:57:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1810.0,
@@ -1887,7 +4505,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1816.974,
+  "time": "19:57:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1820.0,
@@ -1897,7 +4531,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1826.974,
+  "time": "19:57:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1830.0,
@@ -1907,7 +4557,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1836.974,
+  "time": "19:58:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1840.0,
@@ -1917,7 +4583,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1846.974,
+  "time": "19:58:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1850.0,
@@ -1927,7 +4609,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1856.974,
+  "time": "19:58:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1860.0,
@@ -1937,7 +4635,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 1866.974,
+  "time": "19:58:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1870.0,
@@ -1947,7 +4661,23 @@
   "family": null,
   "detail": "3 new flows",
   "dest": null,
+  "host": null,
   "flows": 3
+ },
+ {
+  "t": 1876.974,
+  "time": "19:58:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1880.0,
@@ -1957,7 +4687,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1886.974,
+  "time": "19:58:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1890.0,
@@ -1967,7 +4713,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1896.974,
+  "time": "19:59:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1900.0,
@@ -1977,7 +4739,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1906.974,
+  "time": "19:59:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1910.0,
@@ -1987,7 +4765,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1916.974,
+  "time": "19:59:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1920.0,
@@ -1997,7 +4791,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1926.974,
+  "time": "19:59:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1930.0,
@@ -2007,7 +4817,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1936.974,
+  "time": "19:59:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1940.0,
@@ -2017,7 +4843,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1946.974,
+  "time": "19:59:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1950.0,
@@ -2027,7 +4869,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1956.974,
+  "time": "20:00:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1960.0,
@@ -2037,7 +4895,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1966.974,
+  "time": "20:00:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1970.0,
@@ -2047,7 +4921,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1976.974,
+  "time": "20:00:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1980.0,
@@ -2057,7 +4947,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 1986.974,
+  "time": "20:00:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 1990.0,
@@ -2067,7 +4973,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 1996.974,
+  "time": "20:00:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2000.0,
@@ -2077,7 +4999,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2006.974,
+  "time": "20:00:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2010.0,
@@ -2087,7 +5025,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2016.974,
+  "time": "20:01:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2020.0,
@@ -2097,7 +5051,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2026.974,
+  "time": "20:01:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2030.0,
@@ -2107,7 +5077,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2036.974,
+  "time": "20:01:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2040.0,
@@ -2117,7 +5103,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 2046.974,
+  "time": "20:01:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2050.0,
@@ -2127,7 +5129,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2056.974,
+  "time": "20:01:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2060.0,
@@ -2137,7 +5155,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 2066.974,
+  "time": "20:01:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2070.0,
@@ -2147,7 +5181,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2076.974,
+  "time": "20:02:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2080.0,
@@ -2157,7 +5207,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2086.974,
+  "time": "20:02:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2090.0,
@@ -2167,7 +5233,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2096.974,
+  "time": "20:02:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2100.0,
@@ -2177,7 +5259,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2106.974,
+  "time": "20:02:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2110.0,
@@ -2187,7 +5285,23 @@
   "family": null,
   "detail": "10 new flows",
   "dest": null,
+  "host": null,
   "flows": 10
+ },
+ {
+  "t": 2116.974,
+  "time": "20:02:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2120.0,
@@ -2197,7 +5311,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2126.974,
+  "time": "20:02:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2130.0,
@@ -2207,7 +5337,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2136.974,
+  "time": "20:03:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2140.0,
@@ -2217,7 +5363,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2146.974,
+  "time": "20:03:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2150.0,
@@ -2227,7 +5389,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2156.974,
+  "time": "20:03:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2160.0,
@@ -2237,7 +5415,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2166.974,
+  "time": "20:03:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2170.0,
@@ -2247,7 +5441,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 2176.974,
+  "time": "20:03:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2180.0,
@@ -2257,7 +5467,23 @@
   "family": null,
   "detail": "2 new flows",
   "dest": null,
+  "host": null,
   "flows": 2
+ },
+ {
+  "t": 2186.974,
+  "time": "20:03:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2190.0,
@@ -2267,7 +5493,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2196.974,
+  "time": "20:04:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2200.0,
@@ -2277,7 +5519,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2206.974,
+  "time": "20:04:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2210.0,
@@ -2287,7 +5545,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2216.974,
+  "time": "20:04:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2220.0,
@@ -2297,7 +5571,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2226.974,
+  "time": "20:04:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2230.0,
@@ -2307,7 +5597,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2236.974,
+  "time": "20:04:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2240.0,
@@ -2317,7 +5623,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2246.974,
+  "time": "20:04:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2250.0,
@@ -2327,7 +5649,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2256.974,
+  "time": "20:05:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2260.0,
@@ -2337,7 +5675,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2266.974,
+  "time": "20:05:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2270.0,
@@ -2347,7 +5701,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2276.974,
+  "time": "20:05:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2280.0,
@@ -2357,7 +5727,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2286.974,
+  "time": "20:05:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2290.0,
@@ -2367,7 +5753,23 @@
   "family": null,
   "detail": "6 new flows",
   "dest": null,
+  "host": null,
   "flows": 6
+ },
+ {
+  "t": 2296.974,
+  "time": "20:05:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2300.0,
@@ -2377,7 +5779,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2306.974,
+  "time": "20:05:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2310.0,
@@ -2387,7 +5805,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2316.974,
+  "time": "20:06:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2320.0,
@@ -2397,7 +5831,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2326.974,
+  "time": "20:06:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2330.0,
@@ -2407,7 +5857,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2336.974,
+  "time": "20:06:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2340.0,
@@ -2417,7 +5883,23 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 2346.974,
+  "time": "20:06:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2350.0,
@@ -2427,7 +5909,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2356.974,
+  "time": "20:06:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2360.0,
@@ -2437,7 +5935,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2366.974,
+  "time": "20:06:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2370.0,
@@ -2447,7 +5961,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2376.974,
+  "time": "20:07:04",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2380.0,
@@ -2457,7 +5987,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2386.974,
+  "time": "20:07:14",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2390.0,
@@ -2467,7 +6013,23 @@
   "family": null,
   "detail": "0 new flows",
   "dest": null,
+  "host": null,
   "flows": 0
+ },
+ {
+  "t": 2396.974,
+  "time": "20:07:24",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  },
  {
   "t": 2400.0,
@@ -2477,6 +6039,67 @@
   "family": null,
   "detail": "1 new flows",
   "dest": null,
+  "host": null,
   "flows": 1
+ },
+ {
+  "t": 2406.974,
+  "time": "20:07:34",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
+ },
+ {
+  "t": 2416.974,
+  "time": "20:07:44",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
+ },
+ {
+  "t": 2426.974,
+  "time": "20:07:54",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ongoing",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "update",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
+ },
+ {
+  "t": 2430.61,
+  "time": "20:07:57",
+  "type": "session",
+  "state": "c2",
+  "family": null,
+  "detail": "session ended after 37.2 min, 14.4 MB total",
+  "dest": "195.63.128.106",
+  "host": null,
+  "flows": null,
+  "phase": "end",
+  "session": 1131500153369962,
+  "up": 194,
+  "down": 6274
  }
 ]
