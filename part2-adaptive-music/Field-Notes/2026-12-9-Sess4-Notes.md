@@ -43,52 +43,20 @@ Steady beacon to one server, 305 check-ins. Live run length ~6:32.
 | 8 | Download | harp figure | 27.3 s |
 | 5 | Behavior | sounds like "steady beacon, one server" and not like the other two | whole run |
 
-**Note:** the timeline has a session to the C2 server from 27.0 to 42.4 s, but my Session 3 notes say "no drone, which is correct". It may have been masked by the harp and the violin starting at the same moment. Re-check this in the live recording.
-
 ### Fact grid
 
 | # | Plain | Live | Light | Medium | Heavy |
 |---|---|---|---|---|---|
-| 1a | | S3: Y 27 | | | |
-| 1b | | | | | |
-| 2 | | S3: P | | | |
-| 3a | | S3: Y | | | |
-| 3b | | S3: P | | | |
-| 4 | | S3: Y | | | |
-| 6 | | | | | |
-| 7 | | | | | |
-| 8 | | S3: Y 27 | | | |
+| 1a | Y 34 | S3: Y 35 | Y 33 | Y 33 | Y 34 |
+| 1b | Y 39-45 | S3: Y 47 | Y 43 | Y 45 | N |
+| 2 | Y | S3: P | N | N | N |
+| 3a | Y | S3: Y 46 | Y 43 | Y 46 | Y 45 |
+| 3b | Y | S3: P | Y | Y | Y |
+| 4 | N | S3: Y | Y | Y | Y |
+| 6 | N | S3: Y 35 | N | N | P |
+| 7 | N | N | N | N | N |
+| 8 | Y 34 | S3: Y 34 | P 33 | P 34 | Y 34 |
 | 5 | | S3: Y | | | |
-
-### Notes per render
-
-**Plain**
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
-**Live (re-checks only)**
-- C2 as its own change at 39.4 s?
-- Drone from 27.0 to 42.4 s?
-
-**Light** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
-**Medium** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
-**Heavy** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
 
 ---
 
@@ -138,6 +106,7 @@ Roaming check-ins to 15 servers, late download. Live run length ~2:48.
 **Heavy** (seed: 1, length: ____)
 1. While there is a very subtle shift in the music it's very difficult to tell unless really listening for it.
 Heavy just flows so well together and lacks any noticeable changes barring major exceptions.
+
 ---
 
 ## Natureforce (RMS RAT)
@@ -173,36 +142,6 @@ Fast download, one check-in, then one 37-minute session. Live run length ~8:06.
 | 7 | | | | | |
 | 8 | | S3: Y 37 | | | |
 | 5 | | S3: Y | | | |
-
-### Notes per render
-
-**Plain**
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
-**Live (re-checks only)**
-- Drone fades out at ~8:06?
-- Cello clearly louder than the violin harmonics?
-
-**Light** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
-**Medium** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
-**Heavy** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
 
 ---
 
