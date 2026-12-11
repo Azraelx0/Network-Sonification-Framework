@@ -20,8 +20,6 @@ All times are seconds into the speed-5 run.
   - `P`: partly. Heard, but late, smeared, or only on a relisten
   - `N`: not heard
   - `-`: doesn't apply
-- **Order:** for each render, listen once without looking at the answer key and write the four questions first, then go through the grid with the key.
-- **Render check:** before each polished render, note its length. If it doesn't match the live recording (WarmCookie ~6:32, FormBook ~2:48, Natureforce ~8:06), note the offset, since every time in the key shifts with it.
 - **Live column:** "S3" marks come from the Session 3 notes. Blank live cells are things Session 3 didn't check, so I re-listen to the live recording for those.
 
 ---
