@@ -1,6 +1,6 @@
 # Network Sonification Framework
 
-Turning malware network traffic into sound, and measuring what survives the trip.
+Turning malware network traffic into sound and measuring what survives the trip.
 
 ## Research question
 
