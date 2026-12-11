@@ -132,16 +132,20 @@ Fast download, one check-in, then one 37-minute session. Live run length ~8:06.
 
 | # | Plain | Live | Light | Medium | Heavy |
 |---|---|---|---|---|---|
-| 1a | | S3: Y 37 | | | |
-| 1b | | S3: Y 40 | | | |
-| 2 | | S3: P | | | |
-| 3 | | S3: P 39 | | | |
-| 4 | | - | | | |
-| 6a | | S3: Y 40 | | | |
-| 6b | | | | | |
-| 7 | | | | | |
-| 8 | | S3: Y 37 | | | |
+| 1a | P | S3: Y 46 | Y 47 | P 47 | N |
+| 1b | P | S3: Y 40 | Y 47 | Y 47 | N |
+| 2 | N | S3: P | N | N | N |
+| 3 | P | S3: Y 46 | Y 46 | N | N |
+| 4 | - | - | - | - | - |
+| 6a | Y | S3: Y 48 | N | N | N |
+| 6b | N | S3: Y 8:13 | N | N | N |
+| 7 | N | N | N | N | N |
+| 8 | P | S3: Y 45 | Y 46 | P 47 | P 47 |
 | 5 | | S3: Y | | | |
+
+### Notes
+
+For fact 1a the plain version has huge burst of activity at 36-43 s then nothing during the violin in the live mix.
 
 ---
 
