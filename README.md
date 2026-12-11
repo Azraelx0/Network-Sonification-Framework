@@ -31,7 +31,7 @@ part2-adaptive-music/     Part 2: attack timelines driving an adaptive score
 
 Every packet became a sound in a forest or coastal soundscape (protocol = species, packet size = pitch, host = stereo position). It mostly produced noise. Common traffic like HTTPS dominated, loud voices masked quieter ones (gull cries buried an entire coastal render), and the renderer held everything in memory, so captures had to be compressed with `--speed 15`.
 
-The main lesson: how traffic is mapped to sound is never neutral, and mapping everything means hearing nothing. See [`part1-soundscapes/Field Notes`](part1-soundscapes/Field%20Notes).
+The main lesson: how traffic is mapped to sound is never neutral, and mapping everything means too much noise and clutter. See [`part1-soundscapes/Field Notes`](part1-soundscapes/Field%20Notes).
 
 ## Part 2: Adaptive music engine
 
