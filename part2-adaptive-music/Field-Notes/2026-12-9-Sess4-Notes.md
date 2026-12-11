@@ -113,41 +113,31 @@ Roaming check-ins to 15 servers, late download. Live run length ~2:48.
 
 | # | Plain | Live | Light | Medium | Heavy |
 |---|---|---|---|---|---|
-| 1 | | S3: Y 70 | | | |
-| 2 | | S3: P | | | |
-| 3a | | S3: Y | | | |
-| 3b | | S2: P | | | |
-| 4 | | S3: Y | | | |
-| 6 | | S3: Y (none) | | | |
-| 8 | | S3: P 136 | | | |
+| 1 | P 84 | S3: Y 70 | Y 78 | Y 78 | P 83 |
+| 2 | Y | S3: P | N | N | N |
+| 3a | Y | S3: Y 90 | P 90 | P 90 | N |
+| 3b | Y | S2: P | Y | Y | P |
+| 4 | N | S3: Y 85,90,96,102,107 | N | P | N |
+| 6 | - | S3: Y (none) | - | - | - |
+| 8 | Y | S3: P 134 | Y 134 | Y 134 | N |
 | 5 | | S3: Y | | | |
 
 ### Notes per render
 
 **Plain**
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
+1. Can clearly hear increase in packets at the start of the C2 stage, one large burst of crickets as well.
+2. Burst of noise is a sign of evidence.
 
-**Light** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
+**Light** (seed: 1, length: ____)
+1. Can clearly hear the C2 stage start.
+2. At least for the earlier occurances it's already very hard to hear these even in the live. In this one it's almost easier to hear a change in state.
+**Medium** (seed: 1, length: ____)
+1. Can also fairly clearly hear the C2 stage start.
+2. Different to the light version but similar in terms of hearing evidence.
 
-**Medium** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
-**Heavy** (seed: ____, length: ____)
-- Stages:
-- Check-ins:
-- Behavior:
-- Anything wrong:
-
+**Heavy** (seed: 1, length: ____)
+1. While there is a very subtle shift in the music it's very difficult to tell unless really listening for it.
+Heavy just flows so well together and lacks any noticeable changes barring major exceptions.
 ---
 
 ## Natureforce (RMS RAT)
